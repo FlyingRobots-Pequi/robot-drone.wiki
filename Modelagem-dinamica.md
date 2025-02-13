@@ -19,3 +19,7 @@ E tambem para o caso do torque
 Tr = F1*b1 + F2*b2 + F3*b3 + F4*b4 = I alpha
 
 Com isso podemos tomar prever os movimentos do drone com base nos resultados de Fr e Tr
+
+
+#TODO: video referencia
+https://www.youtube.com/watch?v=gWmJx6K9p9s
