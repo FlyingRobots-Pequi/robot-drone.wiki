@@ -23,3 +23,5 @@ Com isso podemos tomar prever os movimentos do drone com base nos resultados de 
 
 #TODO: video referencia
 https://www.youtube.com/watch?v=gWmJx6K9p9s
+#TODO: material de referencia 2
+https://medium.com/towards-data-science/demystifying-drone-dynamics-ee98b1ba882f
